@@ -2,29 +2,29 @@
   "generated_from": {
     "tokens-daily.json": {
       "source_url": "https://openrouter.ai/rankings",
-      "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-16T01:44:15.197Z. Licensed under CC BY 4.0.",
-      "as_of": "2026-12-16T01:44:15.197Z",
+      "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-16T16:28:54.081Z. Licensed under CC BY 4.0.",
+      "as_of": "2026-12-16T16:28:54.081Z",
       "cadence": "daily",
-      "fetched_at": "2026-12-16T01:44:15Z",
-      "content_hash": "cf2cffc632af1325",
+      "fetched_at": "2026-12-16T16:28:54Z",
+      "content_hash": "cfbde72eea5e70a9",
       "notes": "Top 50 models per day plus aggregated 'other' row. Window 2026-09-17..2026-12-15."
     },
     "model-registry.json": {
       "source_url": "https://openrouter.ai/models",
-      "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-16T01:44:14Z. Licensed under CC BY 4.0.",
-      "as_of": "2026-12-16T01:44:14Z",
+      "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-16T16:28:53Z. Licensed under CC BY 4.0.",
+      "as_of": "2026-12-16T16:28:53Z",
       "cadence": "daily",
-      "fetched_at": "2026-12-16T01:44:14Z",
-      "content_hash": "a329a41f05274668",
+      "fetched_at": "2026-12-16T16:28:53Z",
+      "content_hash": "4b906ab2ef677738",
       "notes": "Model metadata and list pricing. Basis for provenance and the derived spend estimate."
     },
     "open-weights.json": {
       "source_url": "https://huggingface.co",
       "citation": "Source: https://huggingface.co",
-      "as_of": "2026-12-16T01:45:24Z",
+      "as_of": "2026-12-16T16:29:51Z",
       "cadence": "daily",
-      "fetched_at": "2026-12-16T01:45:24Z",
-      "content_hash": "3f94ab37e4ef4db9",
+      "fetched_at": "2026-12-16T16:29:51Z",
+      "content_hash": "629e2b8061bb367b",
       "notes": "Licence and download metadata. Models without a public HF repo are listed as unmatched, not assumed proprietary."
     },
     "tasks.json": {
@@ -32,7 +32,7 @@
       "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-15. Licensed under CC BY 4.0.",
       "as_of": "2026-12-15",
       "cadence": "daily (7-day trailing window)",
-      "fetched_at": "2026-12-16T01:44:16Z",
+      "fetched_at": "2026-12-16T16:28:55Z",
       "content_hash": "86fcdc14b04d8e66",
       "notes": "Sampled data: relative shares only, absolute volumes not exposed."
     }
@@ -45,10 +45,10 @@
     },
     "totals": {
       "attributed_tokens": 2450986528555578,
-      "other_tokens": 159370988632265,
+      "other_tokens": 159375637534537,
       "unattributed_tokens": 63635674811726,
-      "denominator": 2610357517187843,
-      "total_including_unattributed": 2673993191999569,
+      "denominator": 2610362166090115,
+      "total_including_unattributed": 2673997840901841,
       "unattributed_pct_of_visible": 2.38
     },
     "reconciliation": {
@@ -62,7 +62,7 @@
       {
         "key": "deepseek",
         "tokens": 928596760241284,
-        "share_pct": 35.574
+        "share_pct": 35.573
       },
       {
         "key": "tencent",
@@ -943,10 +943,10 @@
       }
     ],
     "unclassified": {
-      "tokens": 295966771337675,
+      "tokens": 295971420239947,
       "share_pct": 11.338,
       "beyond_top_models_tokens": 136595782705410,
-      "other_row_tokens": 159370988632265,
+      "other_row_tokens": 159375637534537,
       "note": "Not classified: attributed models ranked below the top 50, and the API's aggregate 'other' row, which carries no model identity. Kept in the denominator, never assigned a licence class."
     },
     "models": [
@@ -1375,310 +1375,310 @@
   },
   "estimated_spend": {
     "label": "Estimated routed spend (derived)",
-    "total_usd": 2602106482.0470495,
+    "total_usd": 2532350597.892568,
     "by_model": [
       {
         "model": "anthropic/claude-opus-5.5-20260921",
         "tokens": 80719524487867,
         "blended_price_per_token": 1.2e-05,
         "estimated_usd": 968634293.854404,
-        "share_pct": 37.225
+        "share_pct": 38.25
       },
       {
         "model": "anthropic/claude-sonnet-5.5-20260928",
         "tokens": 28526642758996,
         "blended_price_per_token": 6e-06,
         "estimated_usd": 171159856.553976,
-        "share_pct": 6.578
+        "share_pct": 6.759
       },
       {
         "model": "openai/gpt-6.1-sol-20260929",
         "tokens": 27734470589562,
         "blended_price_per_token": 6e-06,
         "estimated_usd": 166406823.537372,
-        "share_pct": 6.395
-      },
-      {
-        "model": "deepseek/deepseek-v4.1-flash-20261017",
-        "tokens": 556872112751230,
-        "blended_price_per_token": 2.6799999999999996e-07,
-        "estimated_usd": 149241726.21732962,
-        "share_pct": 5.735
+        "share_pct": 6.571
       },
       {
         "model": "moonshotai/kimi-k3-20260715",
         "tokens": 18145961363858,
         "blended_price_per_token": 8.046e-06,
         "estimated_usd": 146002405.1336015,
-        "share_pct": 5.611
+        "share_pct": 5.765
       },
       {
         "model": "moonshotai/kimi-k3.1-pro-20261023",
         "tokens": 34085112587590,
         "blended_price_per_token": 4.155e-06,
         "estimated_usd": 141623642.80143645,
-        "share_pct": 5.443
+        "share_pct": 5.593
       },
       {
         "model": "openai/gpt-5.6-sol-20260709",
         "tokens": 6471537860711,
         "blended_price_per_token": 1.7500000000000002e-05,
         "estimated_usd": 113251912.56244251,
-        "share_pct": 4.352
+        "share_pct": 4.472
       },
       {
         "model": "google/gemini-4-neon-20261118",
         "tokens": 11567654092412,
         "blended_price_per_token": 9e-06,
         "estimated_usd": 104108886.831708,
-        "share_pct": 4.001
+        "share_pct": 4.111
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash-20261017",
+        "tokens": 556872112751230,
+        "blended_price_per_token": 1.475e-07,
+        "estimated_usd": 82138636.63080642,
+        "share_pct": 3.244
       },
       {
         "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604:free",
         "tokens": 58778048641171,
         "blended_price_per_token": 1.35e-06,
         "estimated_usd": 79350365.66558085,
-        "share_pct": 3.049
+        "share_pct": 3.133
       },
       {
         "model": "deepseek/deepseek-v4.1-flash-20260910",
         "tokens": 253653522134641,
         "blended_price_per_token": 2.65e-07,
         "estimated_usd": 67218183.36567986,
-        "share_pct": 2.583
+        "share_pct": 2.654
       },
       {
         "model": "google/gemini-3.8-flash-20260902",
         "tokens": 22618536757326,
         "blended_price_per_token": 2.25e-06,
         "estimated_usd": 50891707.7039835,
-        "share_pct": 1.956
+        "share_pct": 2.01
       },
       {
         "model": "openai/gpt-6.2-sol-20261117",
         "tokens": 8021521553951,
         "blended_price_per_token": 6e-06,
         "estimated_usd": 48129129.323706,
-        "share_pct": 1.85
+        "share_pct": 1.901
       },
       {
         "model": "anthropic/claude-sonnet-5-20260630",
         "tokens": 6915362627344,
         "blended_price_per_token": 6e-06,
         "estimated_usd": 41492175.764064,
-        "share_pct": 1.595
+        "share_pct": 1.638
       },
       {
         "model": "z-ai/glm-5.3-20260816",
         "tokens": 48343170273871,
         "blended_price_per_token": 7.348499999999999e-07,
         "estimated_usd": 35524978.6757541,
-        "share_pct": 1.365
+        "share_pct": 1.403
       },
       {
         "model": "tencent/hy4-20261104",
         "tokens": 41115092058757,
         "blended_price_per_token": 8.3375e-07,
         "estimated_usd": 34279708.003988646,
-        "share_pct": 1.317
+        "share_pct": 1.354
       },
       {
         "model": "tencent/hy4-flash-20261116",
         "tokens": 161103394200635,
         "blended_price_per_token": 1.755e-07,
         "estimated_usd": 28273645.682211444,
-        "share_pct": 1.087
+        "share_pct": 1.116
       },
       {
         "model": "openai/gpt-6-luna-20260922",
         "tokens": 89645631959827,
         "blended_price_per_token": 3e-07,
         "estimated_usd": 26893689.5879481,
-        "share_pct": 1.034
+        "share_pct": 1.062
       },
       {
         "model": "z-ai/glm-5.3-flash-20260826",
         "tokens": 167480239338575,
         "blended_price_per_token": 1.57e-07,
         "estimated_usd": 26294397.576156273,
-        "share_pct": 1.011
+        "share_pct": 1.038
       },
       {
         "model": "openai/gpt-5.6-luna-20260709",
         "tokens": 37454557716187,
         "blended_price_per_token": 7e-07,
         "estimated_usd": 26218190.4013309,
-        "share_pct": 1.008
+        "share_pct": 1.035
       },
       {
         "model": "openai/gpt-6.1-terra-20261026",
         "tokens": 7592956047990,
         "blended_price_per_token": 3e-06,
         "estimated_usd": 22778868.14397,
-        "share_pct": 0.875
+        "share_pct": 0.9
       },
       {
         "model": "z-ai/glm-5.2-20260616",
         "tokens": 13578362550712,
         "blended_price_per_token": 1.52e-06,
         "estimated_usd": 20639111.07708224,
-        "share_pct": 0.793
+        "share_pct": 0.815
       },
       {
         "model": "google/gemini-3-flash-preview-20251217",
         "tokens": 9298077158513,
         "blended_price_per_token": 1.75e-06,
         "estimated_usd": 16271635.02739775,
-        "share_pct": 0.625
+        "share_pct": 0.643
       },
       {
         "model": "xiaomi/mimo-v2.6-flash-20260921",
         "tokens": 63398646502256,
         "blended_price_per_token": 2.1e-07,
         "estimated_usd": 13313715.76547376,
-        "share_pct": 0.512
-      },
-      {
-        "model": "minimax/minimax-m3.1-flash-20261019",
-        "tokens": 34379776713790,
-        "blended_price_per_token": 3.75e-07,
-        "estimated_usd": 12892416.26767125,
-        "share_pct": 0.495
+        "share_pct": 0.526
       },
       {
         "model": "deepseek/deepseek-v4-pro-20260813",
         "tokens": 11022992328763,
         "blended_price_per_token": 1.09824e-06,
         "estimated_usd": 12105891.095140677,
-        "share_pct": 0.465
+        "share_pct": 0.478
       },
       {
         "model": "xiaomi/mimo-v2.6-pro-20260921",
         "tokens": 13659011293836,
         "blended_price_per_token": 6.525e-07,
         "estimated_usd": 8912504.86922799,
-        "share_pct": 0.343
+        "share_pct": 0.352
+      },
+      {
+        "model": "deepseek/deepseek-v4-pro-20260423",
+        "tokens": 7126514046140,
+        "blended_price_per_token": 1.186795e-06,
+        "estimated_usd": 8457711.237388723,
+        "share_pct": 0.334
       },
       {
         "model": "anthropic/claude-haiku-5.5-20261007",
         "tokens": 27863522652351,
         "blended_price_per_token": 3e-07,
         "estimated_usd": 8359056.7957053,
-        "share_pct": 0.321
+        "share_pct": 0.33
       },
       {
         "model": "minimax/minimax-m3-20260531",
         "tokens": 10821141977557,
         "blended_price_per_token": 7.5e-07,
         "estimated_usd": 8115856.48316775,
-        "share_pct": 0.312
+        "share_pct": 0.32
       },
       {
         "model": "baidu/ernie-5.5-flash-preview-20261110:free",
         "tokens": 11393986151768,
         "blended_price_per_token": 7.05e-07,
         "estimated_usd": 8032760.23699644,
-        "share_pct": 0.309
+        "share_pct": 0.317
       },
       {
-        "model": "deepseek/deepseek-v4-pro-20260423",
-        "tokens": 7126514046140,
-        "blended_price_per_token": 1.0526999999999999e-06,
-        "estimated_usd": 7502081.336371577,
-        "share_pct": 0.288
+        "model": "nvidia/nemotron-3.5-super-vl-20261015:free",
+        "tokens": 21683487547726,
+        "blended_price_per_token": 3.1e-07,
+        "estimated_usd": 6721881.13979506,
+        "share_pct": 0.265
       }
     ],
     "by_vendor": [
       {
         "vendor": "anthropic",
         "estimated_usd": 1189645382.9681494,
-        "share_pct": 45.719,
+        "share_pct": 46.978,
         "token_share_pct": 6.034,
-        "parity_ratio": 7.577379304166253
+        "parity_ratio": 7.786118926762317
       },
       {
         "vendor": "openai",
         "estimated_usd": 403678613.55676955,
-        "share_pct": 15.514,
+        "share_pct": 15.941,
         "token_share_pct": 7.621,
-        "parity_ratio": 2.0356332410735343
+        "parity_ratio": 2.09171032226862
       },
       {
         "vendor": "moonshotai",
         "estimated_usd": 287626047.935038,
-        "share_pct": 11.054,
+        "share_pct": 11.358,
         "token_share_pct": 2.001,
-        "parity_ratio": 5.524260967211128
+        "parity_ratio": 5.6764418338577
       },
       {
         "vendor": "deepseek",
-        "estimated_usd": 249502668.1059703,
-        "share_pct": 9.588,
-        "token_share_pct": 35.574,
-        "parity_ratio": 0.26953983509087887
+        "estimated_usd": 183987503.65680048,
+        "share_pct": 7.265,
+        "token_share_pct": 35.573,
+        "parity_ratio": 0.20423872777471747
       },
       {
         "vendor": "google",
         "estimated_usd": 173181671.70017344,
-        "share_pct": 6.655,
+        "share_pct": 6.839,
         "token_share_pct": 3.123,
-        "parity_ratio": 2.130824790037005
+        "parity_ratio": 2.1895241826154
       },
       {
         "vendor": "nvidia",
         "estimated_usd": 86877761.00819546,
-        "share_pct": 3.339,
+        "share_pct": 3.431,
         "token_share_pct": 3.573,
-        "parity_ratio": 0.9344962049552102
+        "parity_ratio": 0.9602394569833291
       },
       {
         "vendor": "z-ai",
         "estimated_usd": 82458487.3289926,
-        "share_pct": 3.169,
+        "share_pct": 3.256,
         "token_share_pct": 8.949,
-        "parity_ratio": 0.35412585183644607
+        "parity_ratio": 0.3638812162832551
       },
       {
         "vendor": "tencent",
         "estimated_usd": 62553353.68620009,
-        "share_pct": 2.404,
+        "share_pct": 2.47,
         "token_share_pct": 10.975,
-        "parity_ratio": 0.21903058521879165
-      },
-      {
-        "vendor": "minimax",
-        "estimated_usd": 26136499.490599126,
-        "share_pct": 1.004,
-        "token_share_pct": 2.296,
-        "parity_ratio": 0.4375349475395417
+        "parity_ratio": 0.225064381319038
       },
       {
         "vendor": "xiaomi",
         "estimated_usd": 22226220.63470175,
-        "share_pct": 0.854,
+        "share_pct": 0.878,
         "token_share_pct": 3.291,
-        "parity_ratio": 0.2595557431871557
+        "parity_ratio": 0.2667059155225618
+      },
+      {
+        "vendor": "minimax",
+        "estimated_usd": 17126177.986883435,
+        "share_pct": 0.676,
+        "token_share_pct": 2.296,
+        "parity_ratio": 0.29459663702821953
       },
       {
         "vendor": "qwen",
         "estimated_usd": 8249400.581233883,
-        "share_pct": 0.317,
+        "share_pct": 0.326,
         "token_share_pct": 0.973,
-        "parity_ratio": 0.3258362278983765
+        "parity_ratio": 0.33481227733571106
       },
       {
         "vendor": "baidu",
         "estimated_usd": 8032760.23699644,
-        "share_pct": 0.309,
+        "share_pct": 0.317,
         "token_share_pct": 0.436,
-        "parity_ratio": 0.7072354887528212
+        "parity_ratio": 0.7267182232290585
       },
       {
         "vendor": "meta",
-        "estimated_usd": 1937614.814031,
-        "share_pct": 0.074,
+        "estimated_usd": 6707216.612435101,
+        "share_pct": 0.265,
         "token_share_pct": 2.497,
-        "parity_ratio": 0.02982080312214646
+        "parity_ratio": 0.1060708934720815
       }
     ],
     "models_without_pricing": [
@@ -1687,19 +1687,18 @@
       "typesafe/jev-1.13-20260917",
       "meta/muse-spark-1.3-contributor-20260902",
       "tencent/hy3-20260706",
-      "meta/muse-ember-1.1-20261208:free",
       "typesafe/jev-1.14-20261014",
       "upstage/solar-mini4-20260922",
       "xiaomi/mimo-v2.5-20260422",
       "dots-studio/dots-3-note-preview-20260813:free"
     ],
     "price_coverage": {
-      "priced_tokens": 2040790706161605,
+      "priced_tokens": 2063503095677815,
       "top_models_tokens": 2314390745850168,
       "attributed_tokens": 2450986528555578,
       "top_models_count": 50,
-      "pct_of_top_models": 88.178,
-      "pct_of_attributed": 83.264
+      "pct_of_top_models": 89.16,
+      "pct_of_attributed": 84.191
     },
     "assumptions": [
       "Tokens multiplied by published list prices from /api/v1/models.",
