@@ -2,58 +2,58 @@
   "generated_from": {
     "tokens-daily.json": {
       "source_url": "https://openrouter.ai/rankings",
-      "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-28T15:06:15.284Z. Licensed under CC BY 4.0.",
-      "as_of": "2026-12-28T15:06:15.284Z",
+      "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-29T14:13:13.362Z. Licensed under CC BY 4.0.",
+      "as_of": "2026-12-29T14:13:13.362Z",
       "cadence": "daily",
-      "fetched_at": "2026-12-28T15:06:16Z",
-      "content_hash": "4d9b481f677ba955",
-      "notes": "Top 50 models per day plus aggregated 'other' row. Window 2026-09-29..2026-12-27."
+      "fetched_at": "2026-12-29T14:13:14Z",
+      "content_hash": "3f87dc75acfaf78b",
+      "notes": "Top 50 models per day plus aggregated 'other' row. Window 2026-09-30..2026-12-28."
     },
     "model-registry.json": {
       "source_url": "https://openrouter.ai/models",
-      "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-28T15:06:14Z. Licensed under CC BY 4.0.",
-      "as_of": "2026-12-28T15:06:14Z",
+      "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-29T14:13:12Z. Licensed under CC BY 4.0.",
+      "as_of": "2026-12-29T14:13:12Z",
       "cadence": "daily",
-      "fetched_at": "2026-12-28T15:06:14Z",
-      "content_hash": "a4d4239f7c40d691",
+      "fetched_at": "2026-12-29T14:13:12Z",
+      "content_hash": "2e846a4a680ac74c",
       "notes": "Model metadata and list pricing. Basis for provenance and the derived spend estimate."
     },
     "open-weights.json": {
       "source_url": "https://huggingface.co",
       "citation": "Source: https://huggingface.co",
-      "as_of": "2026-12-28T15:07:09Z",
+      "as_of": "2026-12-29T14:14:18Z",
       "cadence": "daily",
-      "fetched_at": "2026-12-28T15:07:09Z",
-      "content_hash": "62aa96ead4caea49",
+      "fetched_at": "2026-12-29T14:14:18Z",
+      "content_hash": "23b7d003873056a6",
       "notes": "Licence and download metadata. Models without a public HF repo are listed as unmatched, not assumed proprietary."
     },
     "tasks.json": {
       "source_url": "https://openrouter.ai/rankings",
-      "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-27. Licensed under CC BY 4.0.",
-      "as_of": "2026-12-27",
+      "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-28. Licensed under CC BY 4.0.",
+      "as_of": "2026-12-28",
       "cadence": "daily (7-day trailing window)",
-      "fetched_at": "2026-12-28T15:06:16Z",
-      "content_hash": "1d2824ebd81ee2d4",
+      "fetched_at": "2026-12-29T14:13:14Z",
+      "content_hash": "07eb8dc2afc17755",
       "notes": "Sampled data: relative shares only, absolute volumes not exposed."
     }
   },
   "token_share": {
     "window": {
       "days": 90,
-      "start": "2026-09-29",
-      "end": "2026-12-27"
+      "start": "2026-09-30",
+      "end": "2026-12-28"
     },
     "totals": {
-      "attributed_tokens": 2728240486817947,
-      "other_tokens": 170706887790181,
-      "unattributed_tokens": 44614856934355,
-      "denominator": 2898947374608128,
-      "total_including_unattributed": 2943562231542483,
-      "unattributed_pct_of_visible": 1.516
+      "attributed_tokens": 2753942048395939,
+      "other_tokens": 171697997780978,
+      "unattributed_tokens": 39411838329831,
+      "denominator": 2925640046176917,
+      "total_including_unattributed": 2965051884506748,
+      "unattributed_pct_of_visible": 1.329
     },
     "reconciliation": {
-      "listed_vendors": 2564957726629321,
-      "tail_vendors": 163282760188626,
+      "listed_vendors": 2588815437371245,
+      "tail_vendors": 165126611024694,
       "listed_vendor_count": 12,
       "tail_vendor_count": 18,
       "sums_exactly": true
@@ -61,123 +61,123 @@
     "by_vendor": [
       {
         "key": "deepseek",
-        "tokens": 1169998188195126,
-        "share_pct": 40.359
+        "tokens": 1189766592476860,
+        "share_pct": 40.667
       },
       {
         "key": "tencent",
-        "tokens": 285127595264494,
-        "share_pct": 9.836
+        "tokens": 287818720211552,
+        "share_pct": 9.838
       },
       {
         "key": "z-ai",
-        "tokens": 219733520776619,
-        "share_pct": 7.58
+        "tokens": 219231672922469,
+        "share_pct": 7.493
       },
       {
         "key": "openai",
-        "tokens": 197677799541314,
-        "share_pct": 6.819
+        "tokens": 196603077445612,
+        "share_pct": 6.72
       },
       {
         "key": "anthropic",
-        "tokens": 174375775593468,
-        "share_pct": 6.015
+        "tokens": 175275286174016,
+        "share_pct": 5.991
       },
       {
         "key": "nvidia",
-        "tokens": 92069099623779,
-        "share_pct": 3.176
+        "tokens": 91878125565209,
+        "share_pct": 3.14
       },
       {
         "key": "google",
-        "tokens": 83865053890534,
-        "share_pct": 2.893
-      },
-      {
-        "key": "xiaomi",
-        "tokens": 75308624710841,
-        "share_pct": 2.598
+        "tokens": 84065943850501,
+        "share_pct": 2.873
       },
       {
         "key": "meta",
-        "tokens": 73953396206949,
-        "share_pct": 2.551
+        "tokens": 74496743348431,
+        "share_pct": 2.546
+      },
+      {
+        "key": "xiaomi",
+        "tokens": 73852142237591,
+        "share_pct": 2.524
       },
       {
         "key": "minimax",
-        "tokens": 66742754037375,
-        "share_pct": 2.302
+        "tokens": 67621795348217,
+        "share_pct": 2.311
       },
       {
         "key": "typesafe",
-        "tokens": 66672910859342,
-        "share_pct": 2.3
+        "tokens": 67316117953439,
+        "share_pct": 2.301
       },
       {
         "key": "moonshotai",
-        "tokens": 59433007929480,
-        "share_pct": 2.05
+        "tokens": 60889219837348,
+        "share_pct": 2.081
       },
       {
         "key": "stepfun",
         "tokens": 49168370150838,
-        "share_pct": 1.696
-      },
-      {
-        "key": "qwen",
-        "tokens": 27549931531124,
-        "share_pct": 0.95
+        "share_pct": 1.681
       },
       {
         "key": "upstage",
-        "tokens": 27094175508208,
-        "share_pct": 0.935
+        "tokens": 27882131551948,
+        "share_pct": 0.953
+      },
+      {
+        "key": "qwen",
+        "tokens": 27664274452628,
+        "share_pct": 0.946
       },
       {
         "key": "baidu",
         "tokens": 11393986151768,
-        "share_pct": 0.393
+        "share_pct": 0.389
       },
       {
         "key": "thinkingmachines",
-        "tokens": 8082245808108,
-        "share_pct": 0.279
+        "tokens": 8319010103216,
+        "share_pct": 0.284
       },
       {
         "key": "mistralai",
-        "tokens": 7067341502246,
-        "share_pct": 0.244
+        "tokens": 7568687640461,
+        "share_pct": 0.259
+      },
+      {
+        "key": "perplexity",
+        "tokens": 7190642589523,
+        "share_pct": 0.246
       },
       {
         "key": "amazon",
         "tokens": 6880237658214,
-        "share_pct": 0.237
-      },
-      {
-        "key": "perplexity",
-        "tokens": 6706438555584,
-        "share_pct": 0.231
+        "share_pct": 0.235
       },
       {
         "key": "dots-studio",
-        "tokens": 5336794883687,
-        "share_pct": 0.184
+        "tokens": 5259945876790,
+        "share_pct": 0.18
       },
       {
         "key": "poolside",
-        "tokens": 4375083239021,
-        "share_pct": 0.151
+        "tokens": 4234131834401,
+        "share_pct": 0.145
       },
       {
         "key": "liquid",
         "tokens": 2363912573823,
-        "share_pct": 0.082
+        "share_pct": 0.081
       },
       {
         "key": "x-ai",
         "tokens": 2266507249170,
-        "share_pct": 0.078
+        "share_pct": 0.077
       },
       {
         "key": "particle-ai",
@@ -186,13 +186,13 @@
       },
       {
         "key": "inclusionai",
-        "tokens": 1649211347380,
-        "share_pct": 0.057
+        "tokens": 1586249162459,
+        "share_pct": 0.054
       },
       {
         "key": "scaledown",
         "tokens": 1269171517912,
-        "share_pct": 0.044
+        "share_pct": 0.043
       },
       {
         "key": "prime-intellect",
@@ -202,7 +202,7 @@
       {
         "key": "recursive",
         "tokens": 130466630934,
-        "share_pct": 0.005
+        "share_pct": 0.004
       },
       {
         "key": "langchain",
@@ -213,253 +213,253 @@
     "by_model": [
       {
         "key": "deepseek/deepseek-v4.1-flash-20261017",
-        "tokens": 615122490914688,
-        "share_pct": 21.219
-      },
-      {
-        "key": "deepseek/deepseek-v4.1-flash-20260910",
-        "tokens": 238347890039999,
-        "share_pct": 8.222
+        "tokens": 619157710541774,
+        "share_pct": 21.163
       },
       {
         "key": "deepseek/deepseek-v4.1-flash-20261214",
-        "tokens": 227834039551830,
-        "share_pct": 7.859
+        "tokens": 247244654014996,
+        "share_pct": 8.451
+      },
+      {
+        "key": "deepseek/deepseek-v4.1-flash-20260910",
+        "tokens": 235730630714465,
+        "share_pct": 8.057
       },
       {
         "key": "tencent/hy4-flash-20261116",
         "tokens": 168728733168744,
-        "share_pct": 5.82
+        "share_pct": 5.767
       },
       {
         "key": "z-ai/glm-5.3-flash-20260826",
-        "tokens": 152848963390183,
-        "share_pct": 5.273
+        "tokens": 152414096513989,
+        "share_pct": 5.21
       },
       {
         "key": "openai/gpt-6-luna-20260922",
-        "tokens": 99304589917882,
-        "share_pct": 3.426
+        "tokens": 99513528565721,
+        "share_pct": 3.401
       },
       {
         "key": "anthropic/claude-opus-5.5-20260921",
-        "tokens": 90261795142579,
-        "share_pct": 3.114
+        "tokens": 90586536519997,
+        "share_pct": 3.096
       },
       {
         "key": "xiaomi/mimo-v2.6-flash-20260921",
-        "tokens": 59325916015140,
-        "share_pct": 2.046
+        "tokens": 58122119709557,
+        "share_pct": 1.987
       },
       {
         "key": "nvidia/nemotron-3-ultra-550b-a55b-20260604:free",
-        "tokens": 51695864238958,
-        "share_pct": 1.783
+        "tokens": 50984886007936,
+        "share_pct": 1.743
       },
       {
         "key": "stepfun/step-5-preview-20261008",
         "tokens": 48471103627128,
-        "share_pct": 1.672
+        "share_pct": 1.657
       },
       {
         "key": "z-ai/glm-5.3-20260816",
-        "tokens": 47321418817437,
-        "share_pct": 1.632
+        "tokens": 47146954201974,
+        "share_pct": 1.612
       },
       {
         "key": "moonshotai/kimi-k3.1-pro-20261023",
-        "tokens": 42752466595546,
-        "share_pct": 1.475
-      },
-      {
-        "key": "tencent/hy4-preview-20260827",
-        "tokens": 42654675448830,
-        "share_pct": 1.471
+        "tokens": 43766864841569,
+        "share_pct": 1.496
       },
       {
         "key": "deepseek/deepseek-v4-flash-20260731",
-        "tokens": 42489892059932,
-        "share_pct": 1.466
+        "tokens": 41754701223224,
+        "share_pct": 1.427
+      },
+      {
+        "key": "tencent/hy4-preview-20260827",
+        "tokens": 41475939796411,
+        "share_pct": 1.418
       },
       {
         "key": "tencent/hy4-20261104",
         "tokens": 41453807320986,
-        "share_pct": 1.43
+        "share_pct": 1.417
       },
       {
         "key": "typesafe/jev-1.13-20260917",
-        "tokens": 40198219309810,
-        "share_pct": 1.387
+        "tokens": 40177503260850,
+        "share_pct": 1.373
       },
       {
         "key": "minimax/minimax-m3.1-flash-20261019",
-        "tokens": 39073221552434,
+        "tokens": 39441894318860,
         "share_pct": 1.348
       },
       {
         "key": "anthropic/claude-haiku-5.5-20261007",
-        "tokens": 33013018322610,
-        "share_pct": 1.139
+        "tokens": 33427019147976,
+        "share_pct": 1.143
       },
       {
         "key": "anthropic/claude-sonnet-5.5-20260928",
-        "tokens": 32620562799649,
-        "share_pct": 1.125
+        "tokens": 32787098216305,
+        "share_pct": 1.121
       },
       {
         "key": "meta/muse-spark-1.3-contributor-20260902",
-        "tokens": 31660148632697,
-        "share_pct": 1.092
+        "tokens": 31438826264545,
+        "share_pct": 1.075
       },
       {
         "key": "openai/gpt-6.1-sol-20260929",
-        "tokens": 30478269522648,
-        "share_pct": 1.051
+        "tokens": 30581593842542,
+        "share_pct": 1.045
       },
       {
         "key": "deepseek/deepseek-v4-flash-20260423",
-        "tokens": 29713602988518,
-        "share_pct": 1.025
+        "tokens": 29523496692318,
+        "share_pct": 1.009
       },
       {
         "key": "nvidia/nemotron-3.5-super-vl-20261015:free",
-        "tokens": 28256856612042,
-        "share_pct": 0.975
-      },
-      {
-        "key": "openai/gpt-5.6-luna-20260709",
-        "tokens": 24252976809269,
-        "share_pct": 0.837
+        "tokens": 28765152701737,
+        "share_pct": 0.983
       },
       {
         "key": "typesafe/jev-1.14-20261014",
-        "tokens": 24082110075841,
-        "share_pct": 0.831
+        "tokens": 24374659963532,
+        "share_pct": 0.833
       },
       {
         "key": "meta/muse-ember-1.1-20261208:free",
         "tokens": 24033669977642,
-        "share_pct": 0.829
+        "share_pct": 0.821
+      },
+      {
+        "key": "openai/gpt-5.6-luna-20260709",
+        "tokens": 23095440589658,
+        "share_pct": 0.789
       },
       {
         "key": "google/gemini-3.8-flash-20260902",
-        "tokens": 21483644877385,
-        "share_pct": 0.741
-      },
-      {
-        "key": "tencent/hy3-20260706",
-        "tokens": 17911880234289,
-        "share_pct": 0.618
-      },
-      {
-        "key": "google/gemini-4-neon-20261118",
-        "tokens": 16679184812013,
-        "share_pct": 0.575
-      },
-      {
-        "key": "moonshotai/kimi-k3-20260715",
-        "tokens": 15769671593722,
-        "share_pct": 0.544
+        "tokens": 21360543013536,
+        "share_pct": 0.73
       },
       {
         "key": "tencent/hy4.1-flash-20261224",
-        "tokens": 14378499091645,
-        "share_pct": 0.496
+        "tokens": 18686183275413,
+        "share_pct": 0.639
       },
       {
-        "key": "xiaomi/mimo-v2.6-pro-20260921",
-        "tokens": 13753524307874,
-        "share_pct": 0.474
+        "key": "tencent/hy3-20260706",
+        "tokens": 17474056649998,
+        "share_pct": 0.597
+      },
+      {
+        "key": "google/gemini-4-neon-20261118",
+        "tokens": 17153890980710,
+        "share_pct": 0.586
+      },
+      {
+        "key": "moonshotai/kimi-k3-20260715",
+        "tokens": 15494001659541,
+        "share_pct": 0.53
+      },
+      {
+        "key": "upstage/solar-mini-4-5-20261125",
+        "tokens": 14355332679176,
+        "share_pct": 0.491
       },
       {
         "key": "minimax/minimax-m3.1-flash-20261019:free",
         "tokens": 13675271306027,
-        "share_pct": 0.472
+        "share_pct": 0.467
       },
       {
-        "key": "upstage/solar-mini-4-5-20261125",
-        "tokens": 13397764860132,
-        "share_pct": 0.462
+        "key": "xiaomi/mimo-v2.6-pro-20260921",
+        "tokens": 13667429199203,
+        "share_pct": 0.467
       },
       {
         "key": "openai/gpt-6.2-sol-20261117",
-        "tokens": 11759656722266,
-        "share_pct": 0.406
+        "tokens": 11967405919364,
+        "share_pct": 0.409
       },
       {
         "key": "baidu/ernie-5.5-flash-preview-20261110:free",
         "tokens": 11393986151768,
-        "share_pct": 0.393
+        "share_pct": 0.389
       },
       {
         "key": "z-ai/glm-5.2-20260616",
-        "tokens": 11203415766730,
-        "share_pct": 0.386
+        "tokens": 11094267614312,
+        "share_pct": 0.379
       },
       {
-        "key": "deepseek/deepseek-v4-pro-20260813",
-        "tokens": 10287294046702,
-        "share_pct": 0.355
+        "key": "meta/muse-ember-1.1-20261208",
+        "tokens": 10935272817417,
+        "share_pct": 0.374
       },
       {
         "key": "upstage/solar-mini4-20260922",
         "tokens": 10284737110421,
-        "share_pct": 0.355
-      },
-      {
-        "key": "meta/muse-ember-1.1-20261208",
-        "tokens": 10195197388490,
         "share_pct": 0.352
       },
       {
+        "key": "deepseek/deepseek-v4-pro-20260813",
+        "tokens": 10259283601603,
+        "share_pct": 0.351
+      },
+      {
         "key": "minimax/minimax-m3-20260531",
-        "tokens": 9566738601686,
-        "share_pct": 0.33
+        "tokens": 9459164008658,
+        "share_pct": 0.323
       },
       {
         "key": "openai/gpt-6.1-terra-20261026",
-        "tokens": 9305048228458,
-        "share_pct": 0.321
+        "tokens": 9411587739921,
+        "share_pct": 0.322
       },
       {
         "key": "google/gemini-3-flash-preview-20251217",
-        "tokens": 9040366550972,
-        "share_pct": 0.312
-      },
-      {
-        "key": "qwen/qwen3.8-flash-20260826",
-        "tokens": 8952785480088,
+        "tokens": 9027191361274,
         "share_pct": 0.309
       },
       {
+        "key": "qwen/qwen3.8-flash-20260826",
+        "tokens": 8865601471679,
+        "share_pct": 0.303
+      },
+      {
         "key": "nvidia/nemotron-3.5-lightning-20260807:free",
-        "tokens": 8602241891268,
-        "share_pct": 0.297
+        "tokens": 8613949974025,
+        "share_pct": 0.294
       },
       {
         "key": "z-ai/glm-5.4-20261202",
-        "tokens": 8040625769662,
-        "share_pct": 0.277
+        "tokens": 8233521868974,
+        "share_pct": 0.281
       },
       {
         "key": "anthropic/claude-fable-5.2-20261109",
         "tokens": 7749980023590,
-        "share_pct": 0.267
+        "share_pct": 0.265
       },
       {
         "key": "meta/muse-ember-20261109",
-        "tokens": 7367471007961,
-        "share_pct": 0.254
+        "tokens": 7462443866867,
+        "share_pct": 0.255
+      },
+      {
+        "key": "google/gemma-4-31b-it-20260402",
+        "tokens": 6894717897944,
+        "share_pct": 0.236
       },
       {
         "key": "amazon/ergo-1.0-20261201",
         "tokens": 6880237658214,
-        "share_pct": 0.237
-      },
-      {
-        "key": "google/gemma-4-31b-it-20260402",
-        "tokens": 6855386492812,
-        "share_pct": 0.236
+        "share_pct": 0.235
       }
     ],
     "exclusion_rule": "Models published under an anonymous or stealth provider are excluded from all share denominators because vendor and licence cannot be established. Their volume is reported above so the effect is visible."
@@ -915,7 +915,7 @@
         15416462484243,
         15862668481121,
         15237920264875,
-        15896438395748
+        15896438447545
       ],
       "_unattributed": [
         10923869976538,
@@ -944,7 +944,7 @@
       250147113326601,
       245186732697172,
       311622502853985,
-      275950718030496
+      275950718082293
     ],
     "covered": {
       "start": "2026-10-04",
@@ -952,8 +952,8 @@
       "days": 84
     },
     "days_dropped": {
-      "leading": 5,
-      "trailing": 1,
+      "leading": 4,
+      "trailing": 2,
       "total": 6
     },
     "reconciliation": {
@@ -966,31 +966,31 @@
     "buckets": [
       {
         "classification": "open",
-        "tokens": 1407782415574408,
-        "share_pct": 48.562
+        "tokens": 1425863107723385,
+        "share_pct": 48.737
       },
       {
         "classification": "unknown",
-        "tokens": 778783077082713,
-        "share_pct": 26.864
+        "tokens": 779444209547753,
+        "share_pct": 26.642
       },
       {
         "classification": "open-restricted",
-        "tokens": 393965420170076,
-        "share_pct": 13.59
+        "tokens": 399291362322933,
+        "share_pct": 13.648
       }
     ],
     "unclassified": {
-      "tokens": 318416461780931,
-      "share_pct": 10.984,
-      "beyond_top_models_tokens": 147709573990750,
-      "other_row_tokens": 170706887790181,
+      "tokens": 321041366582846,
+      "share_pct": 10.973,
+      "beyond_top_models_tokens": 149343368801868,
+      "other_row_tokens": 171697997780978,
       "note": "Not classified: attributed models ranked below the top 50, and the API's aggregate 'other' row, which carries no model identity. Kept in the denominator, never assigned a licence class."
     },
     "models": [
       {
         "model": "deepseek/deepseek-v4.1-flash-20261017",
-        "tokens": 615122490914688,
+        "tokens": 619157710541774,
         "classification": "open",
         "evidence": {
           "license": "mit",
@@ -998,21 +998,21 @@
         }
       },
       {
-        "model": "deepseek/deepseek-v4.1-flash-20260910",
-        "tokens": 238347890039999,
-        "classification": "open",
-        "evidence": {
-          "license": "mit",
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
-        }
-      },
-      {
         "model": "deepseek/deepseek-v4.1-flash-20261214",
-        "tokens": 227834039551830,
+        "tokens": 247244654014996,
         "classification": "open",
         "evidence": {
           "license": "mit",
           "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        }
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash-20260910",
+        "tokens": 235730630714465,
+        "classification": "open",
+        "evidence": {
+          "license": "mit",
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
         }
       },
       {
@@ -1026,7 +1026,7 @@
       },
       {
         "model": "z-ai/glm-5.3-flash-20260826",
-        "tokens": 152848963390183,
+        "tokens": 152414096513989,
         "classification": "open",
         "evidence": {
           "license": "mit",
@@ -1035,7 +1035,7 @@
       },
       {
         "model": "openai/gpt-6-luna-20260922",
-        "tokens": 99304589917882,
+        "tokens": 99513528565721,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
@@ -1043,7 +1043,7 @@
       },
       {
         "model": "anthropic/claude-opus-5.5-20260921",
-        "tokens": 90261795142579,
+        "tokens": 90586536519997,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
@@ -1051,7 +1051,7 @@
       },
       {
         "model": "xiaomi/mimo-v2.6-flash-20260921",
-        "tokens": 59325916015140,
+        "tokens": 58122119709557,
         "classification": "open",
         "evidence": {
           "license": "mit",
@@ -1060,7 +1060,7 @@
       },
       {
         "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604:free",
-        "tokens": 51695864238958,
+        "tokens": 50984886007936,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
@@ -1076,7 +1076,7 @@
       },
       {
         "model": "z-ai/glm-5.3-20260816",
-        "tokens": 47321418817437,
+        "tokens": 47146954201974,
         "classification": "open-restricted",
         "evidence": {
           "license": "other",
@@ -1085,7 +1085,7 @@
       },
       {
         "model": "moonshotai/kimi-k3.1-pro-20261023",
-        "tokens": 42752466595546,
+        "tokens": 43766864841569,
         "classification": "open-restricted",
         "evidence": {
           "license": "other",
@@ -1093,20 +1093,20 @@
         }
       },
       {
-        "model": "tencent/hy4-preview-20260827",
-        "tokens": 42654675448830,
-        "classification": "unknown",
-        "evidence": {
-          "note": "no public HuggingFace repo matched; not assumed proprietary"
-        }
-      },
-      {
         "model": "deepseek/deepseek-v4-flash-20260731",
-        "tokens": 42489892059932,
+        "tokens": 41754701223224,
         "classification": "open",
         "evidence": {
           "license": "mit",
           "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731"
+        }
+      },
+      {
+        "model": "tencent/hy4-preview-20260827",
+        "tokens": 41475939796411,
+        "classification": "unknown",
+        "evidence": {
+          "note": "no public HuggingFace repo matched; not assumed proprietary"
         }
       },
       {
@@ -1120,7 +1120,7 @@
       },
       {
         "model": "typesafe/jev-1.13-20260917",
-        "tokens": 40198219309810,
+        "tokens": 40177503260850,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
@@ -1128,7 +1128,7 @@
       },
       {
         "model": "minimax/minimax-m3.1-flash-20261019",
-        "tokens": 39073221552434,
+        "tokens": 39441894318860,
         "classification": "open-restricted",
         "evidence": {
           "license": "other",
@@ -1137,7 +1137,7 @@
       },
       {
         "model": "anthropic/claude-haiku-5.5-20261007",
-        "tokens": 33013018322610,
+        "tokens": 33427019147976,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
@@ -1145,7 +1145,7 @@
       },
       {
         "model": "anthropic/claude-sonnet-5.5-20260928",
-        "tokens": 32620562799649,
+        "tokens": 32787098216305,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
@@ -1153,7 +1153,7 @@
       },
       {
         "model": "meta/muse-spark-1.3-contributor-20260902",
-        "tokens": 31660148632697,
+        "tokens": 31438826264545,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
@@ -1161,7 +1161,7 @@
       },
       {
         "model": "openai/gpt-6.1-sol-20260929",
-        "tokens": 30478269522648,
+        "tokens": 30581593842542,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
@@ -1169,7 +1169,7 @@
       },
       {
         "model": "deepseek/deepseek-v4-flash-20260423",
-        "tokens": 29713602988518,
+        "tokens": 29523496692318,
         "classification": "open",
         "evidence": {
           "license": "mit",
@@ -1178,15 +1178,7 @@
       },
       {
         "model": "nvidia/nemotron-3.5-super-vl-20261015:free",
-        "tokens": 28256856612042,
-        "classification": "unknown",
-        "evidence": {
-          "note": "no public HuggingFace repo matched; not assumed proprietary"
-        }
-      },
-      {
-        "model": "openai/gpt-5.6-luna-20260709",
-        "tokens": 24252976809269,
+        "tokens": 28765152701737,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
@@ -1194,7 +1186,7 @@
       },
       {
         "model": "typesafe/jev-1.14-20261014",
-        "tokens": 24082110075841,
+        "tokens": 24374659963532,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
@@ -1209,41 +1201,24 @@
         }
       },
       {
+        "model": "openai/gpt-5.6-luna-20260709",
+        "tokens": 23095440589658,
+        "classification": "unknown",
+        "evidence": {
+          "note": "no public HuggingFace repo matched; not assumed proprietary"
+        }
+      },
+      {
         "model": "google/gemini-3.8-flash-20260902",
-        "tokens": 21483644877385,
+        "tokens": 21360543013536,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
-        }
-      },
-      {
-        "model": "tencent/hy3-20260706",
-        "tokens": 17911880234289,
-        "classification": "unknown",
-        "evidence": {
-          "note": "no public HuggingFace repo matched; not assumed proprietary"
-        }
-      },
-      {
-        "model": "google/gemini-4-neon-20261118",
-        "tokens": 16679184812013,
-        "classification": "unknown",
-        "evidence": {
-          "note": "no public HuggingFace repo matched; not assumed proprietary"
-        }
-      },
-      {
-        "model": "moonshotai/kimi-k3-20260715",
-        "tokens": 15769671593722,
-        "classification": "open-restricted",
-        "evidence": {
-          "license": "other",
-          "source": "https://huggingface.co/moonshotai/Kimi-K3"
         }
       },
       {
         "model": "tencent/hy4.1-flash-20261224",
-        "tokens": 14378499091645,
+        "tokens": 18686183275413,
         "classification": "open-restricted",
         "evidence": {
           "license": "other",
@@ -1251,12 +1226,36 @@
         }
       },
       {
-        "model": "xiaomi/mimo-v2.6-pro-20260921",
-        "tokens": 13753524307874,
-        "classification": "open",
+        "model": "tencent/hy3-20260706",
+        "tokens": 17474056649998,
+        "classification": "unknown",
         "evidence": {
-          "license": "mit",
-          "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL"
+          "note": "no public HuggingFace repo matched; not assumed proprietary"
+        }
+      },
+      {
+        "model": "google/gemini-4-neon-20261118",
+        "tokens": 17153890980710,
+        "classification": "unknown",
+        "evidence": {
+          "note": "no public HuggingFace repo matched; not assumed proprietary"
+        }
+      },
+      {
+        "model": "moonshotai/kimi-k3-20260715",
+        "tokens": 15494001659541,
+        "classification": "open-restricted",
+        "evidence": {
+          "license": "other",
+          "source": "https://huggingface.co/moonshotai/Kimi-K3"
+        }
+      },
+      {
+        "model": "upstage/solar-mini-4-5-20261125",
+        "tokens": 14355332679176,
+        "classification": "unknown",
+        "evidence": {
+          "note": "no public HuggingFace repo matched; not assumed proprietary"
         }
       },
       {
@@ -1268,16 +1267,17 @@
         }
       },
       {
-        "model": "upstage/solar-mini-4-5-20261125",
-        "tokens": 13397764860132,
-        "classification": "unknown",
+        "model": "xiaomi/mimo-v2.6-pro-20260921",
+        "tokens": 13667429199203,
+        "classification": "open",
         "evidence": {
-          "note": "no public HuggingFace repo matched; not assumed proprietary"
+          "license": "mit",
+          "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL"
         }
       },
       {
         "model": "openai/gpt-6.2-sol-20261117",
-        "tokens": 11759656722266,
+        "tokens": 11967405919364,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
@@ -1293,7 +1293,7 @@
       },
       {
         "model": "z-ai/glm-5.2-20260616",
-        "tokens": 11203415766730,
+        "tokens": 11094267614312,
         "classification": "open",
         "evidence": {
           "license": "mit",
@@ -1301,12 +1301,11 @@
         }
       },
       {
-        "model": "deepseek/deepseek-v4-pro-20260813",
-        "tokens": 10287294046702,
-        "classification": "open",
+        "model": "meta/muse-ember-1.1-20261208",
+        "tokens": 10935272817417,
+        "classification": "unknown",
         "evidence": {
-          "license": "mit",
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813"
+          "note": "no public HuggingFace repo matched; not assumed proprietary"
         }
       },
       {
@@ -1318,16 +1317,17 @@
         }
       },
       {
-        "model": "meta/muse-ember-1.1-20261208",
-        "tokens": 10195197388490,
-        "classification": "unknown",
+        "model": "deepseek/deepseek-v4-pro-20260813",
+        "tokens": 10259283601603,
+        "classification": "open",
         "evidence": {
-          "note": "no public HuggingFace repo matched; not assumed proprietary"
+          "license": "mit",
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813"
         }
       },
       {
         "model": "minimax/minimax-m3-20260531",
-        "tokens": 9566738601686,
+        "tokens": 9459164008658,
         "classification": "open-restricted",
         "evidence": {
           "license": "other",
@@ -1336,7 +1336,7 @@
       },
       {
         "model": "openai/gpt-6.1-terra-20261026",
-        "tokens": 9305048228458,
+        "tokens": 9411587739921,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
@@ -1344,7 +1344,7 @@
       },
       {
         "model": "google/gemini-3-flash-preview-20251217",
-        "tokens": 9040366550972,
+        "tokens": 9027191361274,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
@@ -1352,7 +1352,7 @@
       },
       {
         "model": "qwen/qwen3.8-flash-20260826",
-        "tokens": 8952785480088,
+        "tokens": 8865601471679,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
@@ -1360,7 +1360,7 @@
       },
       {
         "model": "nvidia/nemotron-3.5-lightning-20260807:free",
-        "tokens": 8602241891268,
+        "tokens": 8613949974025,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
@@ -1368,7 +1368,7 @@
       },
       {
         "model": "z-ai/glm-5.4-20261202",
-        "tokens": 8040625769662,
+        "tokens": 8233521868974,
         "classification": "open-restricted",
         "evidence": {
           "license": "other",
@@ -1385,10 +1385,19 @@
       },
       {
         "model": "meta/muse-ember-20261109",
-        "tokens": 7367471007961,
+        "tokens": 7462443866867,
         "classification": "unknown",
         "evidence": {
           "note": "no public HuggingFace repo matched; not assumed proprietary"
+        }
+      },
+      {
+        "model": "google/gemma-4-31b-it-20260402",
+        "tokens": 6894717897944,
+        "classification": "open",
+        "evidence": {
+          "license": "apache-2.0",
+          "source": "https://huggingface.co/google/gemma-4-31B-it"
         }
       },
       {
@@ -1399,339 +1408,330 @@
           "license": "other",
           "source": "https://huggingface.co/Amazon-FMR/Ergo"
         }
-      },
-      {
-        "model": "google/gemma-4-31b-it-20260402",
-        "tokens": 6855386492812,
-        "classification": "open",
-        "evidence": {
-          "license": "apache-2.0",
-          "source": "https://huggingface.co/google/gemma-4-31B-it"
-        }
       }
     ],
     "method": "Licence taken from each model's HuggingFace repository. 'open' means a standard permissive or copyleft licence; 'open-restricted' means weights are published under a bespoke licence with use restrictions; 'unknown' means no public repo matched. Unknown is never collapsed into proprietary."
   },
   "estimated_spend": {
     "label": "Estimated routed spend (derived)",
-    "total_usd": 2806762827.881603,
+    "total_usd": 2825103112.9749393,
     "by_model": [
       {
         "model": "anthropic/claude-opus-5.5-20260921",
-        "tokens": 90261795142579,
+        "tokens": 90586536519997,
         "blended_price_per_token": 1.2e-05,
-        "estimated_usd": 1083141541.710948,
-        "share_pct": 38.59
+        "estimated_usd": 1087038438.239964,
+        "share_pct": 38.478
       },
       {
         "model": "anthropic/claude-sonnet-5.5-20260928",
-        "tokens": 32620562799649,
+        "tokens": 32787098216305,
         "blended_price_per_token": 6e-06,
-        "estimated_usd": 195723376.797894,
-        "share_pct": 6.973
+        "estimated_usd": 196722589.29783002,
+        "share_pct": 6.963
       },
       {
         "model": "anthropic/claude-fable-5.2-20261109",
         "tokens": 7749980023590,
         "blended_price_per_token": 2.4e-05,
         "estimated_usd": 185999520.56616,
-        "share_pct": 6.627
+        "share_pct": 6.584
       },
       {
         "model": "openai/gpt-6.1-sol-20260929",
-        "tokens": 30478269522648,
+        "tokens": 30581593842542,
         "blended_price_per_token": 6e-06,
-        "estimated_usd": 182869617.135888,
-        "share_pct": 6.515
+        "estimated_usd": 183489563.05525202,
+        "share_pct": 6.495
       },
       {
         "model": "moonshotai/kimi-k3.1-pro-20261023",
-        "tokens": 42752466595546,
+        "tokens": 43766864841569,
         "blended_price_per_token": 4.15e-06,
-        "estimated_usd": 177422736.3715159,
-        "share_pct": 6.321
+        "estimated_usd": 181632489.09251136,
+        "share_pct": 6.429
       },
       {
         "model": "google/gemini-4-neon-20261118",
-        "tokens": 16679184812013,
+        "tokens": 17153890980710,
         "blended_price_per_token": 9e-06,
-        "estimated_usd": 150112663.308117,
-        "share_pct": 5.348
+        "estimated_usd": 154385018.82639,
+        "share_pct": 5.465
       },
       {
         "model": "moonshotai/kimi-k3-20260715",
-        "tokens": 15769671593722,
+        "tokens": 15494001659541,
         "blended_price_per_token": 8.046e-06,
-        "estimated_usd": 126882777.64308722,
-        "share_pct": 4.521
+        "estimated_usd": 124664737.3526669,
+        "share_pct": 4.413
       },
       {
         "model": "deepseek/deepseek-v4.1-flash-20261017",
-        "tokens": 615122490914688,
+        "tokens": 619157710541774,
         "blended_price_per_token": 1.7e-07,
-        "estimated_usd": 104570823.45549695,
+        "estimated_usd": 105256810.79210158,
         "share_pct": 3.726
       },
       {
         "model": "openai/gpt-6.2-sol-20261117",
-        "tokens": 11759656722266,
+        "tokens": 11967405919364,
         "blended_price_per_token": 6e-06,
-        "estimated_usd": 70557940.333596,
-        "share_pct": 2.514
+        "estimated_usd": 71804435.516184,
+        "share_pct": 2.542
       },
       {
         "model": "z-ai/glm-5.3-20260816",
-        "tokens": 47321418817437,
+        "tokens": 47146954201974,
         "blended_price_per_token": 1.225e-06,
-        "estimated_usd": 57968738.051360324,
-        "share_pct": 2.065
+        "estimated_usd": 57755018.89741815,
+        "share_pct": 2.044
       },
       {
         "model": "google/gemini-3.8-flash-20260902",
-        "tokens": 21483644877385,
+        "tokens": 21360543013536,
         "blended_price_per_token": 2.25e-06,
-        "estimated_usd": 48338200.97411625,
-        "share_pct": 1.722
+        "estimated_usd": 48061221.780456,
+        "share_pct": 1.701
       },
       {
         "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604:free",
-        "tokens": 51695864238958,
+        "tokens": 50984886007936,
         "blended_price_per_token": 7.5e-07,
-        "estimated_usd": 38771898.1792185,
-        "share_pct": 1.381
+        "estimated_usd": 38238664.505952,
+        "share_pct": 1.354
       },
       {
         "model": "tencent/hy4-20261104",
         "tokens": 41453807320986,
         "blended_price_per_token": 8.3375e-07,
         "estimated_usd": 34562111.853872076,
-        "share_pct": 1.231
+        "share_pct": 1.223
       },
       {
         "model": "deepseek/deepseek-v4.1-flash-20260910",
-        "tokens": 238347890039999,
+        "tokens": 235730630714465,
         "blended_price_per_token": 1.45e-07,
-        "estimated_usd": 34560444.05579985,
-        "share_pct": 1.231
+        "estimated_usd": 34180941.45359742,
+        "share_pct": 1.21
       },
       {
         "model": "openai/gpt-6-luna-20260922",
-        "tokens": 99304589917882,
+        "tokens": 99513528565721,
         "blended_price_per_token": 3e-07,
-        "estimated_usd": 29791376.9753646,
-        "share_pct": 1.061
+        "estimated_usd": 29854058.569716297,
+        "share_pct": 1.057
       },
       {
         "model": "openai/gpt-6.1-terra-20261026",
-        "tokens": 9305048228458,
+        "tokens": 9411587739921,
         "blended_price_per_token": 3e-06,
-        "estimated_usd": 27915144.685374,
-        "share_pct": 0.995
+        "estimated_usd": 28234763.219763,
+        "share_pct": 0.999
       },
       {
         "model": "deepseek/deepseek-v4-pro-20260813",
-        "tokens": 10287294046702,
+        "tokens": 10259283601603,
         "blended_price_per_token": 2.64e-06,
-        "estimated_usd": 27158456.28329328,
-        "share_pct": 0.968
+        "estimated_usd": 27084508.708231922,
+        "share_pct": 0.959
       },
       {
         "model": "z-ai/glm-5.3-flash-20260826",
-        "tokens": 152848963390183,
+        "tokens": 152414096513989,
         "blended_price_per_token": 1.6249999999999998e-07,
-        "estimated_usd": 24837956.550904736,
-        "share_pct": 0.885
+        "estimated_usd": 24767290.683523208,
+        "share_pct": 0.877
       },
       {
         "model": "z-ai/glm-5.4-20261202",
-        "tokens": 8040625769662,
+        "tokens": 8233521868974,
         "blended_price_per_token": 2.9e-06,
-        "estimated_usd": 23317814.7320198,
-        "share_pct": 0.831
+        "estimated_usd": 23877213.4200246,
+        "share_pct": 0.845
       },
       {
         "model": "z-ai/glm-5.2-20260616",
-        "tokens": 11203415766730,
+        "tokens": 11094267614312,
         "blended_price_per_token": 1.52e-06,
-        "estimated_usd": 17029191.9654296,
-        "share_pct": 0.607
+        "estimated_usd": 16863286.77375424,
+        "share_pct": 0.597
       },
       {
         "model": "openai/gpt-5.6-luna-20260709",
-        "tokens": 24252976809269,
+        "tokens": 23095440589658,
         "blended_price_per_token": 7e-07,
-        "estimated_usd": 16977083.7664883,
-        "share_pct": 0.605
+        "estimated_usd": 16166808.412760599,
+        "share_pct": 0.572
       },
       {
         "model": "google/gemini-3-flash-preview-20251217",
-        "tokens": 9040366550972,
+        "tokens": 9027191361274,
         "blended_price_per_token": 1.75e-06,
-        "estimated_usd": 15820641.464201,
-        "share_pct": 0.564
+        "estimated_usd": 15797584.8822295,
+        "share_pct": 0.559
       },
       {
         "model": "tencent/hy4-flash-20261116",
         "tokens": 168728733168744,
         "blended_price_per_token": 8.775e-08,
         "estimated_usd": 14805946.335557286,
-        "share_pct": 0.528
+        "share_pct": 0.524
+      },
+      {
+        "model": "minimax/minimax-m3.1-flash-20261019",
+        "tokens": 39441894318860,
+        "blended_price_per_token": 3.75e-07,
+        "estimated_usd": 14790710.3695725,
+        "share_pct": 0.524
       },
       {
         "model": "amazon/ergo-1.0-20261201",
         "tokens": 6880237658214,
         "blended_price_per_token": 2e-06,
         "estimated_usd": 13760475.316428,
-        "share_pct": 0.49
-      },
-      {
-        "model": "deepseek/deepseek-v4.1-flash-20261214",
-        "tokens": 227834039551830,
-        "blended_price_per_token": 6e-08,
-        "estimated_usd": 13670042.373109799,
         "share_pct": 0.487
       },
       {
         "model": "xiaomi/mimo-v2.6-flash-20260921",
-        "tokens": 59325916015140,
+        "tokens": 58122119709557,
         "blended_price_per_token": 2.1e-07,
-        "estimated_usd": 12458442.3631794,
-        "share_pct": 0.444
+        "estimated_usd": 12205645.13900697,
+        "share_pct": 0.432
       },
       {
         "model": "anthropic/claude-haiku-5.5-20261007",
-        "tokens": 33013018322610,
+        "tokens": 33427019147976,
         "blended_price_per_token": 3e-07,
-        "estimated_usd": 9903905.496783,
-        "share_pct": 0.353
+        "estimated_usd": 10028105.7443928,
+        "share_pct": 0.355
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash-20261214",
+        "tokens": 247244654014996,
+        "blended_price_per_token": 3.75e-08,
+        "estimated_usd": 9271674.52556235,
+        "share_pct": 0.328
       },
       {
         "model": "xiaomi/mimo-v2.6-pro-20260921",
-        "tokens": 13753524307874,
+        "tokens": 13667429199203,
         "blended_price_per_token": 6.525e-07,
-        "estimated_usd": 8974174.610887785,
-        "share_pct": 0.32
+        "estimated_usd": 8917997.552479958,
+        "share_pct": 0.316
       },
       {
         "model": "nvidia/nemotron-3.5-super-vl-20261015:free",
-        "tokens": 28256856612042,
+        "tokens": 28765152701737,
         "blended_price_per_token": 3.1e-07,
-        "estimated_usd": 8759625.54973302,
-        "share_pct": 0.312
-      },
-      {
-        "model": "baidu/ernie-5.5-flash-preview-20261110:free",
-        "tokens": 11393986151768,
-        "blended_price_per_token": 7.05e-07,
-        "estimated_usd": 8032760.23699644,
-        "share_pct": 0.286
+        "estimated_usd": 8917197.33753847,
+        "share_pct": 0.316
       }
     ],
     "by_vendor": [
       {
         "vendor": "anthropic",
-        "estimated_usd": 1474768344.571785,
-        "share_pct": 52.543,
-        "token_share_pct": 6.015,
-        "parity_ratio": 8.735188276445115
+        "estimated_usd": 1479788653.848347,
+        "share_pct": 52.38,
+        "token_share_pct": 5.991,
+        "parity_ratio": 8.743103036461328
       },
       {
         "vendor": "openai",
-        "estimated_usd": 328111162.896711,
-        "share_pct": 11.69,
-        "token_share_pct": 6.819,
-        "parity_ratio": 1.7143430193877123
+        "estimated_usd": 329549628.7736759,
+        "share_pct": 11.665,
+        "token_share_pct": 6.72,
+        "parity_ratio": 1.7358696238694464
       },
       {
         "vendor": "moonshotai",
-        "estimated_usd": 304305514.01460314,
+        "estimated_usd": 306297226.4451783,
         "share_pct": 10.842,
-        "token_share_pct": 2.05,
-        "parity_ratio": 5.28830782104787
+        "token_share_pct": 2.081,
+        "parity_ratio": 5.209418440030727
       },
       {
         "vendor": "google",
-        "estimated_usd": 214819936.6658592,
-        "share_pct": 7.654,
-        "token_share_pct": 2.893,
-        "parity_ratio": 2.645624289472213
+        "estimated_usd": 219009139.1757473,
+        "share_pct": 7.752,
+        "token_share_pct": 2.873,
+        "parity_ratio": 2.6979179219175635
       },
       {
         "vendor": "deepseek",
-        "estimated_usd": 189069889.61834162,
-        "share_pct": 6.736,
-        "token_share_pct": 40.359,
-        "parity_ratio": 0.1669059414510726
+        "estimated_usd": 184790171.67974305,
+        "share_pct": 6.541,
+        "token_share_pct": 40.667,
+        "parity_ratio": 0.16084356376416048
       },
       {
         "vendor": "z-ai",
-        "estimated_usd": 123153701.29971446,
-        "share_pct": 4.388,
-        "token_share_pct": 7.58,
-        "parity_ratio": 0.578876300530293
+        "estimated_usd": 123262809.77472019,
+        "share_pct": 4.363,
+        "token_share_pct": 7.493,
+        "parity_ratio": 0.582257851670817
       },
       {
         "vendor": "tencent",
-        "estimated_usd": 50629771.484721206,
-        "share_pct": 1.804,
-        "token_share_pct": 9.836,
-        "parity_ratio": 0.18340084456747366
+        "estimated_usd": 51007770.771846846,
+        "share_pct": 1.806,
+        "token_share_pct": 9.838,
+        "parity_ratio": 0.18352866021996728
       },
       {
         "vendor": "nvidia",
-        "estimated_usd": 48434759.12753466,
-        "share_pct": 1.726,
-        "token_share_pct": 3.176,
-        "parity_ratio": 0.543347738229147
-      },
-      {
-        "vendor": "xiaomi",
-        "estimated_usd": 21432616.974067185,
-        "share_pct": 0.764,
-        "token_share_pct": 2.598,
-        "parity_ratio": 0.2939443395631245
+        "estimated_usd": 48060326.59076309,
+        "share_pct": 1.701,
+        "token_share_pct": 3.14,
+        "parity_ratio": 0.5417029236838292
       },
       {
         "vendor": "minimax",
-        "estimated_usd": 17065396.36222594,
-        "share_pct": 0.608,
-        "token_share_pct": 2.302,
-        "parity_ratio": 0.26408690805773777
+        "estimated_usd": 27013310.115826122,
+        "share_pct": 0.956,
+        "token_share_pct": 2.311,
+        "parity_ratio": 0.4136925458871706
+      },
+      {
+        "vendor": "xiaomi",
+        "estimated_usd": 21123642.69148693,
+        "share_pct": 0.748,
+        "token_share_pct": 2.524,
+        "parity_ratio": 0.29620494432287864
       },
       {
         "vendor": "amazon",
         "estimated_usd": 13760475.316428,
-        "share_pct": 0.49,
-        "token_share_pct": 0.237,
-        "parity_ratio": 2.065687450190511
+        "share_pct": 0.487,
+        "token_share_pct": 0.235,
+        "parity_ratio": 2.071173992014832
       },
       {
         "vendor": "meta",
-        "estimated_usd": 9398303.449276019,
-        "share_pct": 0.335,
-        "token_share_pct": 2.551,
-        "parity_ratio": 0.13125805225985984
+        "estimated_usd": 9582211.14702249,
+        "share_pct": 0.339,
+        "token_share_pct": 2.546,
+        "parity_ratio": 0.13320331615627318
       },
       {
         "vendor": "baidu",
         "estimated_usd": 8032760.23699644,
-        "share_pct": 0.286,
-        "token_share_pct": 0.393,
-        "parity_ratio": 0.7281548261921551
+        "share_pct": 0.284,
+        "token_share_pct": 0.389,
+        "parity_ratio": 0.7300888321852284
       },
       {
         "vendor": "qwen",
-        "estimated_usd": 2775363.49882728,
-        "share_pct": 0.099,
-        "token_share_pct": 0.95,
-        "parity_ratio": 0.10404805439838491
+        "estimated_usd": 2748336.45622049,
+        "share_pct": 0.097,
+        "token_share_pct": 0.946,
+        "parity_ratio": 0.10288147985188426
       },
       {
         "vendor": "upstage",
-        "estimated_usd": 1004832.3645099,
-        "share_pct": 0.036,
-        "token_share_pct": 0.935,
-        "parity_ratio": 0.03830471985177307
+        "estimated_usd": 1076649.9509381999,
+        "share_pct": 0.038,
+        "token_share_pct": 0.953,
+        "parity_ratio": 0.03998850254207787
       }
     ],
     "models_without_pricing": [
@@ -1744,12 +1744,12 @@
       "upstage/solar-mini4-20260922"
     ],
     "price_coverage": {
-      "priced_tokens": 2365268038388181,
-      "top_models_tokens": 2580530912827197,
-      "attributed_tokens": 2728240486817947,
+      "priced_tokens": 2390901852921186,
+      "top_models_tokens": 2604598679594071,
+      "attributed_tokens": 2753942048395939,
       "top_models_count": 50,
-      "pct_of_top_models": 91.658,
-      "pct_of_attributed": 86.696
+      "pct_of_top_models": 91.795,
+      "pct_of_attributed": 86.817
     },
     "assumptions": [
       "Tokens multiplied by published list prices from /api/v1/models.",
@@ -1762,32 +1762,32 @@
     ]
   },
   "task_segmentation": {
-    "as_of": "2026-12-27",
+    "as_of": "2026-12-28",
     "window_days": 7,
     "macro_categories": [
       {
         "key": "code",
         "label": "Code",
-        "usage_share": 0.101,
-        "token_share": 0.298
+        "usage_share": 0.103,
+        "token_share": 0.299
       },
       {
         "key": "data",
         "label": "Data",
-        "usage_share": 0.146,
+        "usage_share": 0.142,
         "token_share": 0.06
       },
       {
         "key": "agent",
         "label": "Agent",
-        "usage_share": 0.159,
-        "token_share": 0.364
+        "usage_share": 0.158,
+        "token_share": 0.36
       },
       {
         "key": "general",
         "label": "General",
-        "usage_share": 0.595,
-        "token_share": 0.278
+        "usage_share": 0.598,
+        "token_share": 0.281
       }
     ],
     "classifications": [
@@ -1795,34 +1795,34 @@
         "tag": "classification_tagging",
         "display_name": "Classification",
         "macro_category": "general",
-        "usage_share_pct": 34.0,
+        "usage_share_pct": 34.1,
         "token_share_pct": 9.4,
-        "token_to_request_ratio": 0.2764705882352941,
+        "token_to_request_ratio": 0.2756598240469208,
         "top_models": [
           {
             "id": "typesafe/jev-1.13-20260917",
-            "req_pct": 14.3,
-            "tok_pct": 7.1
+            "req_pct": 13.4,
+            "tok_pct": 6.3
           },
           {
             "id": "typesafe/jev-1.14-20261014",
             "req_pct": 10.0,
-            "tok_pct": 8.2
+            "tok_pct": 7.8
           },
           {
             "id": "perplexity/pplx-decider-v1.3-20261112:free",
-            "req_pct": 8.4,
-            "tok_pct": 8.4
+            "req_pct": 9.1,
+            "tok_pct": 9.8
           },
           {
             "id": "typesafe/jev-1.16-20261216",
-            "req_pct": 8.1,
-            "tok_pct": 5.9
+            "req_pct": 8.6,
+            "tok_pct": 6.3
           },
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 7.7,
-            "tok_pct": 6.0
+            "req_pct": 7.5,
+            "tok_pct": 5.7
           }
         ]
       },
@@ -1830,24 +1830,24 @@
         "tag": "data:extraction",
         "display_name": "Data Extraction",
         "macro_category": "data",
-        "usage_share_pct": 12.0,
+        "usage_share_pct": 11.6,
         "token_share_pct": 4.4,
-        "token_to_request_ratio": 0.36666666666666664,
+        "token_to_request_ratio": 0.3793103448275862,
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 12.5,
-            "tok_pct": 28.0
+            "req_pct": 10.2,
+            "tok_pct": 28.9
           },
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 9.3,
-            "tok_pct": 6.8
+            "req_pct": 9.2,
+            "tok_pct": 6.4
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 8.3,
-            "tok_pct": 10.3
+            "req_pct": 7.6,
+            "tok_pct": 9.7
           },
           {
             "id": "mistralai/mistral-nemo",
@@ -1855,9 +1855,9 @@
             "tok_pct": 1.8
           },
           {
-            "id": "typesafe/jev-1.13-20260917",
-            "req_pct": 4.0,
-            "tok_pct": 1.1
+            "id": "anthropic/claude-haiku-5.5-20261007",
+            "req_pct": 3.9,
+            "tok_pct": 1.9
           }
         ]
       },
@@ -1865,34 +1865,34 @@
         "tag": "agent:workflow_execution",
         "display_name": "Workflow Execution",
         "macro_category": "agent",
-        "usage_share_pct": 9.7,
-        "token_share_pct": 23.8,
-        "token_to_request_ratio": 2.45360824742268,
+        "usage_share_pct": 9.6,
+        "token_share_pct": 23.6,
+        "token_to_request_ratio": 2.458333333333333,
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 32.7,
-            "tok_pct": 43.7
+            "req_pct": 34.2,
+            "tok_pct": 44.7
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 10.6,
-            "tok_pct": 10.8
+            "req_pct": 9.7,
+            "tok_pct": 9.7
           },
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 6.6,
-            "tok_pct": 2.5
+            "req_pct": 6.3,
+            "tok_pct": 2.4
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20260910",
-            "req_pct": 5.0,
-            "tok_pct": 4.3
+            "req_pct": 4.6,
+            "tok_pct": 4.0
           },
           {
             "id": "tencent/hy4.1-flash-20261224",
-            "req_pct": 3.4,
-            "tok_pct": 5.5
+            "req_pct": 4.4,
+            "tok_pct": 6.9
           }
         ]
       },
@@ -1900,69 +1900,34 @@
         "tag": "roleplay_fiction",
         "display_name": "Roleplay & Fiction",
         "macro_category": "general",
-        "usage_share_pct": 7.5,
+        "usage_share_pct": 7.6,
         "token_share_pct": 3.0,
-        "token_to_request_ratio": 0.4,
+        "token_to_request_ratio": 0.39473684210526316,
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 18.2,
-            "tok_pct": 19.2
+            "req_pct": 18.3,
+            "tok_pct": 19.1
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 14.8,
-            "tok_pct": 15.0
+            "req_pct": 15.4,
+            "tok_pct": 15.3
+          },
+          {
+            "id": "deepseek/deepseek-v4.1-flash-20260910",
+            "req_pct": 6.5,
+            "tok_pct": 4.4
           },
           {
             "id": "deepseek/deepseek-v4-flash-20260731",
-            "req_pct": 6.7,
-            "tok_pct": 2.6
-          },
-          {
-            "id": "deepseek/deepseek-v4.1-flash-20260910",
-            "req_pct": 6.6,
-            "tok_pct": 4.5
-          },
-          {
-            "id": "z-ai/glm-5.3-flash-20260826",
-            "req_pct": 4.9,
-            "tok_pct": 6.0
-          }
-        ]
-      },
-      {
-        "tag": "agent:multi_step_planning",
-        "display_name": "Multi-step Planning",
-        "macro_category": "agent",
-        "usage_share_pct": 3.9,
-        "token_share_pct": 9.5,
-        "token_to_request_ratio": 2.435897435897436,
-        "top_models": [
-          {
-            "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 34.7,
-            "tok_pct": 45.9
-          },
-          {
-            "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 11.1,
-            "tok_pct": 12.2
-          },
-          {
-            "id": "openai/gpt-6-luna-20260922",
             "req_pct": 6.2,
-            "tok_pct": 2.3
-          },
-          {
-            "id": "deepseek/deepseek-v4.1-flash-20260910",
-            "req_pct": 4.7,
-            "tok_pct": 4.3
+            "tok_pct": 2.5
           },
           {
             "id": "z-ai/glm-5.3-flash-20260826",
-            "req_pct": 2.7,
-            "tok_pct": 2.1
+            "req_pct": 5.0,
+            "tok_pct": 6.0
           }
         ]
       },
@@ -1976,28 +1941,63 @@
         "top_models": [
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 23.9,
-            "tok_pct": 9.8
+            "req_pct": 23.4,
+            "tok_pct": 9.5
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 15.7,
-            "tok_pct": 24.6
+            "req_pct": 17.8,
+            "tok_pct": 25.5
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 8.0,
-            "tok_pct": 10.8
+            "req_pct": 7.7,
+            "tok_pct": 9.9
           },
           {
-            "id": "deepseek/deepseek-v4-flash-20260731",
-            "req_pct": 4.0,
-            "tok_pct": 1.3
+            "id": "z-ai/glm-5.3-flash-20260826",
+            "req_pct": 3.2,
+            "tok_pct": 3.4
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20260910",
-            "req_pct": 3.2,
-            "tok_pct": 3.8
+            "req_pct": 3.1,
+            "tok_pct": 3.6
+          }
+        ]
+      },
+      {
+        "tag": "agent:multi_step_planning",
+        "display_name": "Multi-step Planning",
+        "macro_category": "agent",
+        "usage_share_pct": 3.9,
+        "token_share_pct": 9.3,
+        "token_to_request_ratio": 2.3846153846153846,
+        "top_models": [
+          {
+            "id": "deepseek/deepseek-v4.1-flash-20261214",
+            "req_pct": 36.2,
+            "tok_pct": 47.2
+          },
+          {
+            "id": "deepseek/deepseek-v4.1-flash-20261017",
+            "req_pct": 9.9,
+            "tok_pct": 10.7
+          },
+          {
+            "id": "openai/gpt-6-luna-20260922",
+            "req_pct": 5.8,
+            "tok_pct": 2.2
+          },
+          {
+            "id": "deepseek/deepseek-v4.1-flash-20260910",
+            "req_pct": 4.3,
+            "tok_pct": 3.9
+          },
+          {
+            "id": "tencent/hy4.1-flash-20261224",
+            "req_pct": 2.9,
+            "tok_pct": 4.9
           }
         ]
       },
@@ -2005,34 +2005,34 @@
         "tag": "qa_knowledge",
         "display_name": "Q&A & Knowledge",
         "macro_category": "general",
-        "usage_share_pct": 3.3,
-        "token_share_pct": 2.2,
-        "token_to_request_ratio": 0.6666666666666666,
+        "usage_share_pct": 3.4,
+        "token_share_pct": 2.3,
+        "token_to_request_ratio": 0.676470588235294,
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 12.6,
-            "tok_pct": 29.0
+            "req_pct": 13.1,
+            "tok_pct": 30.5
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 10.8,
-            "tok_pct": 13.1
+            "req_pct": 9.6,
+            "tok_pct": 13.0
           },
           {
             "id": "typesafe/jev-1.13-20260917",
-            "req_pct": 7.2,
-            "tok_pct": 0.8
-          },
-          {
-            "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 5.2,
-            "tok_pct": 3.8
+            "req_pct": 6.8,
+            "tok_pct": 0.7
           },
           {
             "id": "typesafe/jev-1.16-20261216",
-            "req_pct": 4.8,
-            "tok_pct": 1.4
+            "req_pct": 5.1,
+            "tok_pct": 1.3
+          },
+          {
+            "id": "openai/gpt-6-luna-20260922",
+            "req_pct": 5.0,
+            "tok_pct": 3.6
           }
         ]
       },
@@ -2046,28 +2046,28 @@
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 45.4,
-            "tok_pct": 51.6
+            "req_pct": 47.0,
+            "tok_pct": 53.1
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 8.0,
-            "tok_pct": 7.9
+            "req_pct": 7.0,
+            "tok_pct": 7.0
           },
           {
             "id": "tencent/hy4.1-flash-20261224",
-            "req_pct": 5.0,
-            "tok_pct": 6.2
+            "req_pct": 6.2,
+            "tok_pct": 7.7
           },
           {
             "id": "moonshotai/kimi-k3.1-pro-20261023",
-            "req_pct": 4.7,
-            "tok_pct": 3.5
+            "req_pct": 5.4,
+            "tok_pct": 4.0
           },
           {
             "id": "meta/muse-ember-1.1-20261208",
-            "req_pct": 3.0,
-            "tok_pct": 3.6
+            "req_pct": 2.9,
+            "tok_pct": 3.4
           }
         ]
       },
@@ -2081,28 +2081,28 @@
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 17.2,
-            "tok_pct": 45.9
+            "req_pct": 18.8,
+            "tok_pct": 48.6
           },
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 11.5,
-            "tok_pct": 4.7
+            "req_pct": 11.3,
+            "tok_pct": 4.3
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 6.9,
-            "tok_pct": 5.6
+            "req_pct": 6.3,
+            "tok_pct": 4.8
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20260910",
-            "req_pct": 5.8,
-            "tok_pct": 3.6
+            "req_pct": 5.3,
+            "tok_pct": 3.0
           },
           {
             "id": "anthropic/claude-haiku-5.5-20261007",
-            "req_pct": 4.7,
-            "tok_pct": 1.6
+            "req_pct": 4.6,
+            "tok_pct": 1.4
           }
         ]
       },
@@ -2116,28 +2116,28 @@
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 18.3,
-            "tok_pct": 11.0
+            "req_pct": 18.1,
+            "tok_pct": 10.6
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 12.9,
+            "req_pct": 13.4,
             "tok_pct": 29.9
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20260910",
-            "req_pct": 7.1,
-            "tok_pct": 4.8
+            "req_pct": 6.9,
+            "tok_pct": 4.5
           },
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 5.4,
-            "tok_pct": 3.1
+            "req_pct": 5.5,
+            "tok_pct": 3.0
           },
           {
             "id": "z-ai/glm-5.3-flash-20260826",
-            "req_pct": 4.8,
-            "tok_pct": 2.8
+            "req_pct": 4.7,
+            "tok_pct": 2.7
           }
         ]
       },
@@ -2151,28 +2151,28 @@
         "top_models": [
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 32.6,
+            "req_pct": 34.0,
             "tok_pct": 18.3
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 9.5,
-            "tok_pct": 15.0
+            "req_pct": 8.8,
+            "tok_pct": 15.4
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
             "req_pct": 7.4,
-            "tok_pct": 11.4
+            "tok_pct": 11.3
+          },
+          {
+            "id": "anthropic/claude-haiku-5.5-20261007",
+            "req_pct": 4.9,
+            "tok_pct": 5.4
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20260910",
             "req_pct": 4.9,
             "tok_pct": 4.4
-          },
-          {
-            "id": "anthropic/claude-haiku-5.5-20261007",
-            "req_pct": 4.8,
-            "tok_pct": 5.4
           }
         ]
       },
@@ -2181,23 +2181,23 @@
         "display_name": "Security Audit",
         "macro_category": "general",
         "usage_share_pct": 2.0,
-        "token_share_pct": 5.2,
-        "token_to_request_ratio": 2.5999999999999996,
+        "token_share_pct": 5.4,
+        "token_to_request_ratio": 2.6999999999999997,
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 59.8,
-            "tok_pct": 68.1
+            "req_pct": 61.7,
+            "tok_pct": 69.2
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 11.0,
-            "tok_pct": 11.7
+            "req_pct": 10.5,
+            "tok_pct": 11.1
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20260910",
-            "req_pct": 8.6,
-            "tok_pct": 7.3
+            "req_pct": 7.2,
+            "tok_pct": 6.2
           },
           {
             "id": "typesafe/jev-1.13-20260917",
@@ -2206,8 +2206,8 @@
           },
           {
             "id": "z-ai/glm-5.3-20260816",
-            "req_pct": 1.7,
-            "tok_pct": 1.8
+            "req_pct": 1.4,
+            "tok_pct": 1.6
           }
         ]
       },
@@ -2215,69 +2215,34 @@
         "tag": "code:file_read_write",
         "display_name": "File I/O",
         "macro_category": "code",
-        "usage_share_pct": 1.7,
+        "usage_share_pct": 1.8,
         "token_share_pct": 5.1,
-        "token_to_request_ratio": 2.9999999999999996,
+        "token_to_request_ratio": 2.8333333333333335,
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 38.9,
-            "tok_pct": 45.1
-          },
-          {
-            "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 8.3,
-            "tok_pct": 7.6
-          },
-          {
-            "id": "tencent/hy4.1-flash-20261224",
-            "req_pct": 5.9,
-            "tok_pct": 7.4
-          },
-          {
-            "id": "moonshotai/kimi-k3.1-pro-20261023",
-            "req_pct": 4.9,
-            "tok_pct": 4.9
-          },
-          {
-            "id": "anthropic/claude-opus-5.5-20260921",
-            "req_pct": 4.1,
-            "tok_pct": 3.4
-          }
-        ]
-      },
-      {
-        "tag": "code:debugging",
-        "display_name": "Debugging",
-        "macro_category": "code",
-        "usage_share_pct": 1.6,
-        "token_share_pct": 5.1,
-        "token_to_request_ratio": 3.1874999999999996,
-        "top_models": [
-          {
-            "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 37.2,
+            "req_pct": 40.1,
             "tok_pct": 45.5
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 8.4,
-            "tok_pct": 8.8
+            "req_pct": 7.4,
+            "tok_pct": 6.8
           },
           {
             "id": "tencent/hy4.1-flash-20261224",
-            "req_pct": 5.4,
-            "tok_pct": 7.2
+            "req_pct": 7.3,
+            "tok_pct": 9.2
           },
           {
-            "id": "deepseek/deepseek-v4.1-flash-20260910",
-            "req_pct": 3.1,
-            "tok_pct": 2.9
+            "id": "moonshotai/kimi-k3.1-pro-20261023",
+            "req_pct": 5.8,
+            "tok_pct": 5.4
           },
           {
-            "id": "z-ai/glm-5.3-flash-20260826",
-            "req_pct": 2.9,
-            "tok_pct": 2.3
+            "id": "anthropic/claude-opus-5.5-20260921",
+            "req_pct": 3.8,
+            "tok_pct": 3.2
           }
         ]
       },
@@ -2285,34 +2250,69 @@
         "tag": "code:review_security",
         "display_name": "Code Review",
         "macro_category": "code",
-        "usage_share_pct": 1.6,
-        "token_share_pct": 3.9,
-        "token_to_request_ratio": 2.4375,
+        "usage_share_pct": 1.7,
+        "token_share_pct": 4.0,
+        "token_to_request_ratio": 2.3529411764705883,
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 36.2,
-            "tok_pct": 53.3
+            "req_pct": 37.0,
+            "tok_pct": 54.4
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 9.3,
-            "tok_pct": 11.0
+            "req_pct": 8.5,
+            "tok_pct": 10.3
           },
           {
             "id": "typesafe/jev-1.13-20260917",
-            "req_pct": 8.4,
+            "req_pct": 8.5,
             "tok_pct": 0.4
           },
           {
             "id": "z-ai/glm-5.3-flash-20260826",
-            "req_pct": 4.1,
-            "tok_pct": 2.7
+            "req_pct": 3.8,
+            "tok_pct": 2.6
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20260910",
-            "req_pct": 3.0,
-            "tok_pct": 2.7
+            "req_pct": 3.1,
+            "tok_pct": 2.8
+          }
+        ]
+      },
+      {
+        "tag": "code:debugging",
+        "display_name": "Debugging",
+        "macro_category": "code",
+        "usage_share_pct": 1.7,
+        "token_share_pct": 5.1,
+        "token_to_request_ratio": 2.9999999999999996,
+        "top_models": [
+          {
+            "id": "deepseek/deepseek-v4.1-flash-20261214",
+            "req_pct": 38.1,
+            "tok_pct": 46.4
+          },
+          {
+            "id": "deepseek/deepseek-v4.1-flash-20261017",
+            "req_pct": 7.9,
+            "tok_pct": 8.1
+          },
+          {
+            "id": "tencent/hy4.1-flash-20261224",
+            "req_pct": 6.5,
+            "tok_pct": 8.7
+          },
+          {
+            "id": "moonshotai/kimi-k3.1-pro-20261023",
+            "req_pct": 3.3,
+            "tok_pct": 3.5
+          },
+          {
+            "id": "deepseek/deepseek-v4.1-flash-20260910",
+            "req_pct": 3.1,
+            "tok_pct": 2.8
           }
         ]
       },
@@ -2326,27 +2326,27 @@
         "top_models": [
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 14.1,
+            "req_pct": 14.6,
             "tok_pct": 8.7
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 11.8,
-            "tok_pct": 8.0
-          },
-          {
-            "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 7.8,
-            "tok_pct": 25.9
+            "req_pct": 11.4,
+            "tok_pct": 7.7
           },
           {
             "id": "google/gemini-2.5-flash-lite",
-            "req_pct": 7.7,
+            "req_pct": 7.8,
             "tok_pct": 3.1
           },
           {
+            "id": "deepseek/deepseek-v4.1-flash-20261214",
+            "req_pct": 7.6,
+            "tok_pct": 25.1
+          },
+          {
             "id": "google/gemma-4-26b-a4b-it-20260403",
-            "req_pct": 7.4,
+            "req_pct": 7.2,
             "tok_pct": 2.2
           }
         ]
@@ -2360,29 +2360,29 @@
         "token_to_request_ratio": 0.4666666666666667,
         "top_models": [
           {
-            "id": "mistralai/mistral-nemo",
-            "req_pct": 11.5,
-            "tok_pct": 3.3
+            "id": "deepseek/deepseek-v4.1-flash-20261214",
+            "req_pct": 11.6,
+            "tok_pct": 27.7
           },
           {
-            "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 11.0,
-            "tok_pct": 26.6
+            "id": "mistralai/mistral-nemo",
+            "req_pct": 11.4,
+            "tok_pct": 3.2
           },
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 10.7,
-            "tok_pct": 7.2
+            "req_pct": 10.3,
+            "tok_pct": 6.9
           },
           {
             "id": "google/gemma-4-26b-a4b-it-20260403",
-            "req_pct": 6.6,
-            "tok_pct": 1.7
+            "req_pct": 5.9,
+            "tok_pct": 1.5
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
             "req_pct": 5.7,
-            "tok_pct": 11.3
+            "tok_pct": 12.1
           }
         ]
       },
@@ -2396,28 +2396,28 @@
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 28.7,
-            "tok_pct": 43.9
+            "req_pct": 29.6,
+            "tok_pct": 44.1
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
             "req_pct": 13.0,
-            "tok_pct": 14.7
+            "tok_pct": 14.3
           },
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 10.7,
-            "tok_pct": 4.9
+            "req_pct": 10.5,
+            "tok_pct": 5.5
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20260910",
-            "req_pct": 3.9,
-            "tok_pct": 3.7
+            "req_pct": 3.7,
+            "tok_pct": 3.4
           },
           {
             "id": "z-ai/glm-5.3-flash-20260826",
             "req_pct": 3.4,
-            "tok_pct": 2.8
+            "tok_pct": 2.6
           }
         ]
       },
@@ -2431,28 +2431,28 @@
         "top_models": [
           {
             "id": "deepseek/deepseek-v4-flash-20260731",
-            "req_pct": 24.0,
+            "req_pct": 23.3,
             "tok_pct": 2.8
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 15.6,
-            "tok_pct": 31.6
-          },
-          {
-            "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 8.6,
-            "tok_pct": 9.3
+            "req_pct": 16.2,
+            "tok_pct": 32.4
           },
           {
             "id": "liquid/d1.3-20261210",
-            "req_pct": 7.0,
-            "tok_pct": 0.3
+            "req_pct": 8.3,
+            "tok_pct": 0.4
+          },
+          {
+            "id": "deepseek/deepseek-v4.1-flash-20261017",
+            "req_pct": 7.8,
+            "tok_pct": 8.7
           },
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 5.9,
-            "tok_pct": 5.9
+            "req_pct": 6.3,
+            "tok_pct": 5.7
           }
         ]
       },
@@ -2461,33 +2461,33 @@
         "display_name": "Shell Execution",
         "macro_category": "code",
         "usage_share_pct": 0.8,
-        "token_share_pct": 2.1,
-        "token_to_request_ratio": 2.625,
+        "token_share_pct": 2.2,
+        "token_to_request_ratio": 2.75,
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 36.5,
-            "tok_pct": 44.9
+            "req_pct": 37.8,
+            "tok_pct": 46.5
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 8.4,
-            "tok_pct": 8.8
+            "req_pct": 7.0,
+            "tok_pct": 7.1
           },
           {
             "id": "moonshotai/kimi-k3.1-pro-20261023",
-            "req_pct": 5.1,
-            "tok_pct": 4.1
+            "req_pct": 6.0,
+            "tok_pct": 4.7
           },
           {
             "id": "tencent/hy4.1-flash-20261224",
-            "req_pct": 4.9,
-            "tok_pct": 6.1
+            "req_pct": 5.9,
+            "tok_pct": 7.4
           },
           {
             "id": "z-ai/glm-5.3-flash-20260826",
-            "req_pct": 3.8,
-            "tok_pct": 2.9
+            "req_pct": 4.1,
+            "tok_pct": 3.4
           }
         ]
       },
@@ -2501,63 +2501,28 @@
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 20.7,
-            "tok_pct": 27.8
-          },
-          {
-            "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 13.9,
-            "tok_pct": 13.6
+            "req_pct": 20.8,
+            "tok_pct": 27.9
           },
           {
             "id": "tencent/hy4.1-flash-20261224",
-            "req_pct": 11.6,
-            "tok_pct": 13.2
-          },
-          {
-            "id": "meta/muse-ember-1.1-20261208",
-            "req_pct": 8.2,
-            "tok_pct": 9.3
-          },
-          {
-            "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 3.9,
-            "tok_pct": 2.2
-          }
-        ]
-      },
-      {
-        "tag": "research_report",
-        "display_name": "Research & Reports",
-        "macro_category": "general",
-        "usage_share_pct": 0.5,
-        "token_share_pct": 0.9,
-        "token_to_request_ratio": 1.7999999999999998,
-        "top_models": [
-          {
-            "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 20.9,
-            "tok_pct": 32.3
-          },
-          {
-            "id": "perplexity/pplx-decider-v1.3-20261112:free",
-            "req_pct": 12.4,
-            "tok_pct": 7.0
-          },
-          {
-            "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 7.5,
-            "tok_pct": 3.1
+            "req_pct": 14.5,
+            "tok_pct": 17.1
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 7.0,
-            "tok_pct": 9.7
+            "req_pct": 13.3,
+            "tok_pct": 12.8
           },
           {
-            "id": "upstage/solar-mini-4-5-20261125",
-            "req_pct": 5.1,
-            "tok_pct": 3.0
+            "id": "meta/muse-ember-1.1-20261208",
+            "req_pct": 7.9,
+            "tok_pct": 8.8
+          },
+          {
+            "id": "openai/gpt-6-luna-20260922",
+            "req_pct": 3.7,
+            "tok_pct": 2.1
           }
         ]
       },
@@ -2571,28 +2536,63 @@
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 30.2,
-            "tok_pct": 65.1
+            "req_pct": 34.0,
+            "tok_pct": 68.0
           },
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 4.0,
-            "tok_pct": 1.2
+            "req_pct": 4.5,
+            "tok_pct": 1.4
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
             "req_pct": 4.0,
-            "tok_pct": 3.7
-          },
-          {
-            "id": "qwen/qwen4-35b-a3b-20261203",
-            "req_pct": 3.0,
-            "tok_pct": 0.9
+            "tok_pct": 3.4
           },
           {
             "id": "moonshotai/kimi-k3.1-pro-20261023",
-            "req_pct": 3.0,
+            "req_pct": 3.1,
             "tok_pct": 4.6
+          },
+          {
+            "id": "qwen/qwen4-35b-a3b-20261203",
+            "req_pct": 2.8,
+            "tok_pct": 0.9
+          }
+        ]
+      },
+      {
+        "tag": "research_report",
+        "display_name": "Research & Reports",
+        "macro_category": "general",
+        "usage_share_pct": 0.5,
+        "token_share_pct": 1.0,
+        "token_to_request_ratio": 2.0,
+        "top_models": [
+          {
+            "id": "deepseek/deepseek-v4.1-flash-20261214",
+            "req_pct": 21.1,
+            "tok_pct": 32.1
+          },
+          {
+            "id": "perplexity/pplx-decider-v1.3-20261112:free",
+            "req_pct": 13.3,
+            "tok_pct": 7.5
+          },
+          {
+            "id": "openai/gpt-6-luna-20260922",
+            "req_pct": 6.7,
+            "tok_pct": 2.8
+          },
+          {
+            "id": "deepseek/deepseek-v4.1-flash-20261017",
+            "req_pct": 6.6,
+            "tok_pct": 9.4
+          },
+          {
+            "id": "upstage/solar-mini-4-5-20261125",
+            "req_pct": 5.0,
+            "tok_pct": 2.8
           }
         ]
       },
@@ -2601,33 +2601,33 @@
         "display_name": "Web Search",
         "macro_category": "agent",
         "usage_share_pct": 0.5,
-        "token_share_pct": 0.7,
-        "token_to_request_ratio": 1.4,
+        "token_share_pct": 0.8,
+        "token_to_request_ratio": 1.6,
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 23.8,
-            "tok_pct": 37.4
+            "req_pct": 25.5,
+            "tok_pct": 38.8
           },
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 10.7,
-            "tok_pct": 4.7
+            "req_pct": 10.1,
+            "tok_pct": 4.5
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 8.8,
-            "tok_pct": 8.3
+            "req_pct": 8.6,
+            "tok_pct": 7.8
+          },
+          {
+            "id": "tencent/hy4.1-flash-20261224",
+            "req_pct": 3.9,
+            "tok_pct": 10.0
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20260910",
             "req_pct": 3.6,
-            "tok_pct": 3.6
-          },
-          {
-            "id": "tencent/hy4.1-flash-20261224",
-            "req_pct": 3.1,
-            "tok_pct": 7.8
+            "tok_pct": 3.4
           }
         ]
       },
@@ -2641,8 +2641,8 @@
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 15.8,
-            "tok_pct": 28.4
+            "req_pct": 17.6,
+            "tok_pct": 30.2
           },
           {
             "id": "typesafe/jev-1.16-20261216",
@@ -2651,18 +2651,18 @@
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 6.6,
-            "tok_pct": 19.9
+            "req_pct": 6.9,
+            "tok_pct": 19.6
           },
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 4.6,
-            "tok_pct": 3.6
+            "req_pct": 3.9,
+            "tok_pct": 3.0
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20260910",
-            "req_pct": 3.7,
-            "tok_pct": 4.0
+            "req_pct": 3.4,
+            "tok_pct": 3.7
           }
         ]
       },
@@ -2676,28 +2676,28 @@
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 39.3,
-            "tok_pct": 42.0
+            "req_pct": 40.8,
+            "tok_pct": 43.2
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 7.9,
-            "tok_pct": 8.5
+            "req_pct": 7.1,
+            "tok_pct": 8.0
           },
           {
             "id": "tencent/hy4.1-flash-20261224",
-            "req_pct": 5.5,
-            "tok_pct": 6.8
+            "req_pct": 6.7,
+            "tok_pct": 8.6
           },
           {
             "id": "moonshotai/kimi-k3.1-pro-20261023",
-            "req_pct": 4.1,
-            "tok_pct": 5.0
+            "req_pct": 4.6,
+            "tok_pct": 5.1
           },
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 3.3,
-            "tok_pct": 1.9
+            "req_pct": 3.0,
+            "tok_pct": 1.8
           }
         ]
       },
@@ -2711,17 +2711,17 @@
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 28.5,
-            "tok_pct": 37.3
+            "req_pct": 29.6,
+            "tok_pct": 37.8
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 9.5,
-            "tok_pct": 13.5
+            "req_pct": 10.1,
+            "tok_pct": 13.4
           },
           {
             "id": "openai/gpt-6-luna-20260922",
-            "req_pct": 6.4,
+            "req_pct": 6.3,
             "tok_pct": 1.7
           },
           {
@@ -2730,9 +2730,9 @@
             "tok_pct": 1.9
           },
           {
-            "id": "deepseek/deepseek-v4.1-flash-20260910",
-            "req_pct": 3.9,
-            "tok_pct": 3.6
+            "id": "tencent/hy4.1-flash-20261224",
+            "req_pct": 5.1,
+            "tok_pct": 9.4
           }
         ]
       },
@@ -2746,28 +2746,28 @@
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 24.7,
-            "tok_pct": 33.9
+            "req_pct": 25.4,
+            "tok_pct": 34.0
           },
           {
             "id": "tencent/hy4.1-flash-20261224",
-            "req_pct": 9.3,
-            "tok_pct": 9.3
+            "req_pct": 11.7,
+            "tok_pct": 12.4
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 8.9,
-            "tok_pct": 9.3
+            "req_pct": 7.5,
+            "tok_pct": 7.5
           },
           {
             "id": "upstage/solar-mini-4-5-20261125",
-            "req_pct": 5.7,
+            "req_pct": 5.4,
             "tok_pct": 5.2
           },
           {
             "id": "deepseek/deepseek-v4.1-flash-20260910",
-            "req_pct": 5.0,
-            "tok_pct": 5.6
+            "req_pct": 4.8,
+            "tok_pct": 5.4
           }
         ]
       },
@@ -2781,28 +2781,28 @@
         "top_models": [
           {
             "id": "deepseek/deepseek-v4.1-flash-20261214",
-            "req_pct": 30.3,
-            "tok_pct": 37.9
-          },
-          {
-            "id": "deepseek/deepseek-v4.1-flash-20261017",
-            "req_pct": 10.1,
-            "tok_pct": 9.7
+            "req_pct": 32.6,
+            "tok_pct": 40.2
           },
           {
             "id": "tencent/hy4.1-flash-20261224",
-            "req_pct": 9.7,
-            "tok_pct": 10.6
+            "req_pct": 12.6,
+            "tok_pct": 13.5
+          },
+          {
+            "id": "deepseek/deepseek-v4.1-flash-20261017",
+            "req_pct": 8.5,
+            "tok_pct": 8.3
+          },
+          {
+            "id": "moonshotai/kimi-k3.1-pro-20261023",
+            "req_pct": 4.7,
+            "tok_pct": 3.5
           },
           {
             "id": "upstage/solar-mini-4-5-20261125",
-            "req_pct": 4.4,
-            "tok_pct": 4.3
-          },
-          {
-            "id": "deepseek/deepseek-v4.1-flash-20260910",
-            "req_pct": 3.8,
-            "tok_pct": 3.7
+            "req_pct": 3.9,
+            "tok_pct": 4.0
           }
         ]
       }
